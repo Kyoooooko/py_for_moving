@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+
+  <Placemark>
+    <name>DJI_0921.JPG</name>
+    <description><![CDATA[<img src="DJI_0921.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87184230555556,27.252999694444444,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0971.JPG</name>
+    <description><![CDATA[<img src="DJI_0971.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88811708333333,27.25074672222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0902.JPG</name>
+    <description><![CDATA[<img src="DJI_0902.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88169691666667,27.258594805555557,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0959.JPG</name>
+    <description><![CDATA[<img src="DJI_0959.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88442513888887,27.255120944444446,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0895.JPG</name>
+    <description><![CDATA[<img src="DJI_0895.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88415102777776,27.258304416666668,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0964.JPG</name>
+    <description><![CDATA[<img src="DJI_0964.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8861797222222,27.253501305555556,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0910.JPG</name>
+    <description><![CDATA[<img src="DJI_0910.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87602255555555,27.256922555555555,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0976.JPG</name>
+    <description><![CDATA[<img src="DJI_0976.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8890136111111,27.24904613888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0937.JPG</name>
+    <description><![CDATA[<img src="DJI_0937.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87317605555558,27.25292222222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0942.JPG</name>
+    <description><![CDATA[<img src="DJI_0942.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8754333611111,27.253569555555554,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0930.JPG</name>
+    <description><![CDATA[<img src="DJI_0930.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8716821388889,27.25268663888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0938.JPG</name>
+    <description><![CDATA[<img src="DJI_0938.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87353000000002,27.253001722222223,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0926.JPG</name>
+    <description><![CDATA[<img src="DJI_0926.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87245191666668,27.252306,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0987.JPG</name>
+    <description><![CDATA[<img src="DJI_0987.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89083530555556,27.244365972222223,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0888.JPG</name>
+    <description><![CDATA[<img src="DJI_0888.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.885203,27.258602166666666,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0916.JPG</name>
+    <description><![CDATA[<img src="DJI_0916.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87236719444445,27.25453438888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0960.JPG</name>
+    <description><![CDATA[<img src="DJI_0960.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88486375,27.254906138888888,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0914.JPG</name>
+    <description><![CDATA[<img src="DJI_0914.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87364075000002,27.255248194444444,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0899.JPG</name>
+    <description><![CDATA[<img src="DJI_0899.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88346652777776,27.258544027777777,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0945.JPG</name>
+    <description><![CDATA[<img src="DJI_0945.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87704177777778,27.254152861111113,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0999.JPG</name>
+    <description><![CDATA[<img src="DJI_0999.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89014438888887,27.25187497222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0975.JPG</name>
+    <description><![CDATA[<img src="DJI_0975.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8888293611111,27.24933463888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0979.JPG</name>
+    <description><![CDATA[<img src="DJI_0979.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8890274722222,27.247793166666668,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0946.JPG</name>
+    <description><![CDATA[<img src="DJI_0946.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87756230555556,27.25436911111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0893.JPG</name>
+    <description><![CDATA[<img src="DJI_0893.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8844692222222,27.25820433333333,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0900.JPG</name>
+    <description><![CDATA[<img src="DJI_0900.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88289297222224,27.25870788888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0896.JPG</name>
+    <description><![CDATA[<img src="DJI_0896.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88415105555555,27.258304444444445,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0992.JPG</name>
+    <description><![CDATA[<img src="DJI_0992.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89159366666667,27.247615472222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0928.JPG</name>
+    <description><![CDATA[<img src="DJI_0928.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8723415277778,27.252394916666667,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0958.JPG</name>
+    <description><![CDATA[<img src="DJI_0958.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88396311111111,27.255279472222224,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0886.JPG</name>
+    <description><![CDATA[<img src="DJI_0886.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88521166666666,27.25862811111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0940.JPG</name>
+    <description><![CDATA[<img src="DJI_0940.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87434633333334,27.25321511111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0991.JPG</name>
+    <description><![CDATA[<img src="DJI_0991.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89141825,27.24695902777778,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0943.JPG</name>
+    <description><![CDATA[<img src="DJI_0943.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87598830555555,27.253759111111112,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0907.JPG</name>
+    <description><![CDATA[<img src="DJI_0907.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87810494444446,27.257730722222224,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0968.JPG</name>
+    <description><![CDATA[<img src="DJI_0968.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88732141666665,27.251850555555556,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0993.JPG</name>
+    <description><![CDATA[<img src="DJI_0993.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89179022222223,27.248268666666668,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0905.JPG</name>
+    <description><![CDATA[<img src="DJI_0905.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87948433333335,27.258255138888888,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0951.JPG</name>
+    <description><![CDATA[<img src="DJI_0951.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88039133333334,27.255503833333332,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0894.JPG</name>
+    <description><![CDATA[<img src="DJI_0894.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88415097222222,27.25830436111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0887.JPG</name>
+    <description><![CDATA[<img src="DJI_0887.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88520858333334,27.25861938888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0995.JPG</name>
+    <description><![CDATA[<img src="DJI_0995.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8918094722222,27.249613083333333,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0912.JPG</name>
+    <description><![CDATA[<img src="DJI_0912.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87481869444446,27.25610975,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0990.JPG</name>
+    <description><![CDATA[<img src="DJI_0990.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89125502777776,27.246295305555556,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0923.JPG</name>
+    <description><![CDATA[<img src="DJI_0923.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8720470277778,27.252645083333334,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0897.JPG</name>
+    <description><![CDATA[<img src="DJI_0897.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8836227222222,27.25849138888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0970.JPG</name>
+    <description><![CDATA[<img src="DJI_0970.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88784466666667,27.251111833333333,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0969.JPG</name>
+    <description><![CDATA[<img src="DJI_0969.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8875893611111,27.251476166666667,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0950.JPG</name>
+    <description><![CDATA[<img src="DJI_0950.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87979825000002,27.255284305555556,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0980.JPG</name>
+    <description><![CDATA[<img src="DJI_0980.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8889778611111,27.247524194444445,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0911.JPG</name>
+    <description><![CDATA[<img src="DJI_0911.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87535744444446,27.256554083333334,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0947.JPG</name>
+    <description><![CDATA[<img src="DJI_0947.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87808897222223,27.25457463888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0985.JPG</name>
+    <description><![CDATA[<img src="DJI_0985.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88820591666666,27.244812777777778,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0903.JPG</name>
+    <description><![CDATA[<img src="DJI_0903.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88095322222222,27.258579472222223,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0956.JPG</name>
+    <description><![CDATA[<img src="DJI_0956.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8830198888889,27.255489277777777,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0884.JPG</name>
+    <description><![CDATA[<img src="DJI_0884.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88522502777778,27.2586615,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0997.JPG</name>
+    <description><![CDATA[<img src="DJI_0997.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8910806388889,27.250814833333333,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0944.JPG</name>
+    <description><![CDATA[<img src="DJI_0944.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87653183333333,27.2539505,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0949.JPG</name>
+    <description><![CDATA[<img src="DJI_0949.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87917819444445,27.255022611111112,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0953.JPG</name>
+    <description><![CDATA[<img src="DJI_0953.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88147700000002,27.255717277777777,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0952.JPG</name>
+    <description><![CDATA[<img src="DJI_0952.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8809373611111,27.255664305555555,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0935.JPG</name>
+    <description><![CDATA[<img src="DJI_0935.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87243025,27.25278077777778,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0988.JPG</name>
+    <description><![CDATA[<img src="DJI_0988.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89094797222222,27.244966611111114,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0948.JPG</name>
+    <description><![CDATA[<img src="DJI_0948.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8786076111111,27.254783361111112,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0961.JPG</name>
+    <description><![CDATA[<img src="DJI_0961.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88526538888888,27.2546235,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0925.JPG</name>
+    <description><![CDATA[<img src="DJI_0925.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87228719444445,27.252399861111112,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0917.JPG</name>
+    <description><![CDATA[<img src="DJI_0917.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8717135,27.25421711111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0982.JPG</name>
+    <description><![CDATA[<img src="DJI_0982.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88876658333334,27.246519194444446,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0939.JPG</name>
+    <description><![CDATA[<img src="DJI_0939.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87389233333334,27.25309038888889,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0901.JPG</name>
+    <description><![CDATA[<img src="DJI_0901.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8823658611111,27.258603694444446,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0922.JPG</name>
+    <description><![CDATA[<img src="DJI_0922.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87201508333334,27.252696694444445,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0936.JPG</name>
+    <description><![CDATA[<img src="DJI_0936.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.872802,27.25284611111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0962.JPG</name>
+    <description><![CDATA[<img src="DJI_0962.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.885594,27.254280333333334,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0932.JPG</name>
+    <description><![CDATA[<img src="DJI_0932.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87146877777778,27.252648305555557,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0929.JPG</name>
+    <description><![CDATA[<img src="DJI_0929.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87191447222224,27.252554944444444,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0967.JPG</name>
+    <description><![CDATA[<img src="DJI_0967.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88705027777777,27.25223275,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0983.JPG</name>
+    <description><![CDATA[<img src="DJI_0983.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88861455555553,27.24599061111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0890.JPG</name>
+    <description><![CDATA[<img src="DJI_0890.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88446980555554,27.25820525,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0933.JPG</name>
+    <description><![CDATA[<img src="DJI_0933.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87160866666667,27.25268172222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0918.JPG</name>
+    <description><![CDATA[<img src="DJI_0918.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8714627777778,27.253822888888887,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0978.JPG</name>
+    <description><![CDATA[<img src="DJI_0978.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.889109,27.24824125,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0954.JPG</name>
+    <description><![CDATA[<img src="DJI_0954.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88200352777778,27.255672472222223,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0972.JPG</name>
+    <description><![CDATA[<img src="DJI_0972.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88838577777776,27.250377472222223,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0885.JPG</name>
+    <description><![CDATA[<img src="DJI_0885.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88521955555555,27.258648305555557,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0934.JPG</name>
+    <description><![CDATA[<img src="DJI_0934.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87202686111112,27.25272936111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0927.JPG</name>
+    <description><![CDATA[<img src="DJI_0927.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87261055555555,27.252227027777778,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0931.JPG</name>
+    <description><![CDATA[<img src="DJI_0931.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87168166666666,27.252687388888887,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0920.JPG</name>
+    <description><![CDATA[<img src="DJI_0920.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87180155555555,27.253069583333332,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0963.JPG</name>
+    <description><![CDATA[<img src="DJI_0963.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88587333333334,27.253921777777776,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0977.JPG</name>
+    <description><![CDATA[<img src="DJI_0977.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8890976111111,27.24865925,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0996.JPG</name>
+    <description><![CDATA[<img src="DJI_0996.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89147669444444,27.250229166666667,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0898.JPG</name>
+    <description><![CDATA[<img src="DJI_0898.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88357738888888,27.258506055555557,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0891.JPG</name>
+    <description><![CDATA[<img src="DJI_0891.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88446963888887,27.258205,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0986.JPG</name>
+    <description><![CDATA[<img src="DJI_0986.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89069505555554,27.244072722222224,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0984.JPG</name>
+    <description><![CDATA[<img src="DJI_0984.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88839155555556,27.245371722222224,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0913.JPG</name>
+    <description><![CDATA[<img src="DJI_0913.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87422547222224,27.255673305555554,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0941.JPG</name>
+    <description><![CDATA[<img src="DJI_0941.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87488616666667,27.253377055555557,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0973.JPG</name>
+    <description><![CDATA[<img src="DJI_0973.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88850977777778,27.249991583333333,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0981.JPG</name>
+    <description><![CDATA[<img src="DJI_0981.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8888868611111,27.247036972222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0998.JPG</name>
+    <description><![CDATA[<img src="DJI_0998.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89059924999998,27.251338944444445,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0994.JPG</name>
+    <description><![CDATA[<img src="DJI_0994.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.89191441666665,27.24893980555556,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0915.JPG</name>
+    <description><![CDATA[<img src="DJI_0915.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8730268888889,27.254860833333332,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0908.JPG</name>
+    <description><![CDATA[<img src="DJI_0908.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8774158888889,27.25745661111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0957.JPG</name>
+    <description><![CDATA[<img src="DJI_0957.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88348936111112,27.255396277777777,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0906.JPG</name>
+    <description><![CDATA[<img src="DJI_0906.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87877966666667,27.258018416666665,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0892.JPG</name>
+    <description><![CDATA[<img src="DJI_0892.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88446944444445,27.25820472222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0904.JPG</name>
+    <description><![CDATA[<img src="DJI_0904.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8802116388889,27.258451,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0955.JPG</name>
+    <description><![CDATA[<img src="DJI_0955.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.88250894444445,27.255588583333335,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0924.JPG</name>
+    <description><![CDATA[<img src="DJI_0924.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8721443611111,27.25251561111111,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0989.JPG</name>
+    <description><![CDATA[<img src="DJI_0989.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8910975,27.245628833333335,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0966.JPG</name>
+    <description><![CDATA[<img src="DJI_0966.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8867648611111,27.252634722222222,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0909.JPG</name>
+    <description><![CDATA[<img src="DJI_0909.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87671983333334,27.257187555555557,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0974.JPG</name>
+    <description><![CDATA[<img src="DJI_0974.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8886516388889,27.24964525,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0919.JPG</name>
+    <description><![CDATA[<img src="DJI_0919.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.87169433333335,27.253268972222223,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0889.JPG</name>
+    <description><![CDATA[<img src="DJI_0889.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8844699722222,27.258205555555556,0</coordinates>
+    </Point>
+  </Placemark>
+
+  <Placemark>
+    <name>DJI_0965.JPG</name>
+    <description><![CDATA[<img src="DJI_0965.JPG" width="400">]]></description>
+    <Point>
+      <coordinates>140.8864717222222,27.25306927777778,0</coordinates>
+    </Point>
+  </Placemark>
+</Document>
+</kml>
